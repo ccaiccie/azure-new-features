@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars before running terraform plan / apply.
+# Safe-by-default: leaving both flags false creates zero billable storage accounts
+# and attaches no service endpoint policy.
+
+location            = "westus2"
+resource_group_name = "rg-sep-lab-westus2"
+vnet_name           = "vnet-sep-lab"
+subnet_name         = "snet-app"
+
+# Flip to true only when you are ready to deploy two StorageV2 accounts
+# and test allowed vs. denied egress behavior.
+enable_storage_account         = false
+enable_service_endpoint_policy = false
+
+# Replace with globally unique lowercase names (3-24 chars) if enable_storage_account = true.
+allowed_storage_account_name = "stsepallowchange01"
+denied_storage_account_name  = "stsepdenychange01"
