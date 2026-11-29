@@ -1,0 +1,26 @@
+# Copy to terraform.tfvars and opt in one stage at a time.
+# Leaving all four flags false results in zero Azure resources created.
+
+enable_network               = false
+enable_network_manager       = false
+enable_routing_configuration = false
+enable_deploy                = false
+
+location                     = "westus2"
+resource_group_name          = "rg-avnm-routing-lab"
+network_manager_name         = "avnm-routing-lab"
+network_group_name           = "ng-spokes-routing"
+routing_configuration_name   = "rc-central-udr"
+
+# ManagedOnly (default) or UseExisting (requires API version 2025-01-01 or later)
+route_table_usage_mode        = "ManagedOnly"
+rule_collection_name          = "rc-col-spokes"
+bgp_route_propagation_enabled = false
+
+routing_rule_name   = "rr-default-to-nva"
+destination_type    = "AddressPrefix"
+destination_address = "0.0.0.0/0"
+
+# Official values: Internet, NoNextHop, VirtualAppliance, VirtualNetworkGateway, VnetLocal
+next_hop_type    = "VirtualAppliance"
+next_hop_address = "10.0.1.4"
