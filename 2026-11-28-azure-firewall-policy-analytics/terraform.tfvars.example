@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars before running terraform apply.
+# Safe defaults: BOTH live billing toggles are FALSE.
+
+location            = "eastus"
+resource_group_name = "rg-azfw-policy-analytics-lab"
+prefix              = "azfwpa"
+firewall_sku_tier   = "Basic"
+log_retention_days  = 30
+
+# COST WARNING:
+# Setting enable_azure_firewall = true deploys a live Azure Firewall (Basic: $0.395/hr + $0.065/GB in East US).
+# Setting enable_policy_analytics = true enables Policy Analytics ($0.34246/hr, ~$250/mo at 730 hours).
+# Partial hours are billed as full hours. Destroy immediately after testing.
+enable_azure_firewall   = false
+enable_policy_analytics = false

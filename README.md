@@ -47,3 +47,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-28-azure-appgw-waf-rate-limit-js-challenge](./2026-11-28-azure-appgw-waf-rate-limit-js-challenge) | Azure Application Gateway WAF: rate limit custom rules, JavaScript challenge (preview) and bot protection, with an opt-in Terraform lab | Upload pending |
 | [2026-11-28-azure-dns-private-resolver](./2026-11-28-azure-dns-private-resolver) | Azure DNS Private Resolver: endpoints, rulesets, official limits, and an opt-in Terraform lab | Upload pending |
 | [2026-11-28-azure-bastion-skus](./2026-11-28-azure-bastion-skus) | Azure Bastion SKUs: Developer, Basic, Standard, and Premium, official limits, pricing, and an opt-in Terraform lab | Upload pending |
+| [2026-11-28-azure-firewall-policy-analytics](2026-11-28-azure-firewall-policy-analytics) | Azure Firewall Policy Analytics: Rule Analytics, Traffic Flows, Pricing and Safe Terraform Lab | Upload pending |

@@ -1,0 +1,20 @@
+// 1. Verify Network Rule Aggregation logs (wait up to 60 minutes after first enablement)
+AZFWNetworkRuleAggregation
+| where TimeGenerated > ago(24h)
+| summarize TotalHits = sum(HitCount) by Policy, RuleCollectionGroup, RuleCollection, Rule, Action
+| order by TotalHits desc
+| take 25
+
+// 2. Verify Application Rule Aggregation logs
+AZFWApplicationRuleAggregation
+| where TimeGenerated > ago(24h)
+| summarize TotalHits = sum(HitCount) by Policy, RuleCollectionGroup, RuleCollection, Rule, Action
+| order by TotalHits desc
+| take 25
+
+// 3. Verify NAT (DNAT) Rule Aggregation logs
+AZFWNatRuleAggregation
+| where TimeGenerated > ago(24h)
+| summarize TotalHits = sum(HitCount) by Policy, RuleCollectionGroup, RuleCollection, Rule
+| order by TotalHits desc
+| take 25
