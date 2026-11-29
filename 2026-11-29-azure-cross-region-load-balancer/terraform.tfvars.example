@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars when you are ready to deploy.
+# By default both switches are false so `terraform apply` creates ZERO billable resources.
+
+project_prefix = "nt-crlb-lab"
+home_region    = "eastus2"
+region_1       = "eastus"
+region_2       = "westus2"
+
+# Flip to true only when you are ready to incur Azure Load Balancer & Public IP charges.
+enable_regional_load_balancer = false
+enable_global_load_balancer   = false
+
+frontend_port      = 80
+backend_port       = 80
+enable_floating_ip = false
