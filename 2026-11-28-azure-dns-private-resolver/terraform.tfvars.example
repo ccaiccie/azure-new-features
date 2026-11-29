@@ -1,0 +1,30 @@
+# ============================================================================
+# COST WARNING:
+# Azure DNS Private Resolver inbound and outbound endpoints bill until they
+# are deleted. In US East, official Azure DNS pricing lists:
+#   - Inbound endpoint:  $180/month (prorated hourly)
+#   - Outbound endpoint: $180/month (prorated hourly)
+#   - Ruleset:           $2.50/month (prorated hourly)
+#
+# Leave create_resolver = false until you are ready to run the lab and
+# destroy everything right afterward.
+# ============================================================================
+
+create_resolver = false
+
+location               = "eastus"
+resource_group_name    = "rg-dns-resolver-lab"
+hub_vnet_address_space = "10.10.0.0/16"
+inbound_subnet_prefix  = "10.10.0.0/28"
+outbound_subnet_prefix = "10.10.0.16/28"
+spoke_vnet_address_space = "10.20.0.0/16"
+
+private_dns_zone_name  = "azure.corp.example"
+forwarding_domain_name = "onprem.corp.example."
+
+# RFC 5737 documentation IPs — replace with your own reachable DNS servers
+onprem_dns_servers = ["192.0.2.53", "198.51.100.53"]
+
+# Dynamic assigns the 5th IP in the subnet (10.10.0.4 for 10.10.0.0/28)
+inbound_ip_allocation_method = "Dynamic"
+# inbound_static_ip = "10.10.0.5"
