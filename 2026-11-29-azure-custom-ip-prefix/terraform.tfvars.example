@@ -1,0 +1,23 @@
+# Copy to terraform.tfvars only if you want to customize values.
+# Leave both enable_* flags false for safe zero-cost validation and planning.
+
+create_resource_group   = false
+enable_custom_ip_prefix = false
+enable_public_ip_prefix = false
+
+resource_group_name = "rg-byoip-lab-westus2"
+location            = "westus2"
+
+# RFC 5737 documentation range placeholder (not routable / not valid for real onboarding)
+custom_ip_prefix_name         = "cip-unified-lab-01"
+custom_ip_prefix_cidr         = "203.0.113.0/24"
+zones                         = ["1", "2", "3"]
+roa_validity_end_date         = "2027-12-31"
+wan_validation_signed_message = ""
+
+# Safe rollout posture: provision first, test regionally, then advertise to Internet
+commissioning_enabled         = false
+internet_advertising_disabled = true
+
+public_ip_prefix_name   = "pipfx-derived-lab-01"
+public_ip_prefix_length = 28

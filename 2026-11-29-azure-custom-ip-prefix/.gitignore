@@ -1,0 +1,16 @@
+# Local Terraform state, provider cache, and secrets
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.auto.tfvars
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.key
+*.pem
+*.cer
+byoipauth*.txt
