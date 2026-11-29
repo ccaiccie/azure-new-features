@@ -1,0 +1,19 @@
+# Copy this file to terraform.tfvars and fill in your SSH public key.
+# Never commit terraform.tfvars or state files.
+
+location            = "eastus2"
+resource_group_name = "rg-defender-netsec-lab"
+prefix              = "defnetlab"
+vm_size             = "Standard_B1s"
+admin_username      = "labadmin"
+
+# Replace with your own public key (for example: cat ~/.ssh/id_ed25519.pub)
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIReplaceWithYourOwnPublicKey labadmin@example"
+
+# Phase 1: true  -> TCP 22 open to "*" (wide internet exposure)
+# Phase 2: false -> TCP 22 restricted to trusted_admin_cidr
+allow_open_ssh     = true
+trusted_admin_cidr = "198.51.100.10/32"
+
+# COST WARNING: Keep false unless you want to pay subscription-wide Defender CSPM charges.
+enable_defender_cspm = false
