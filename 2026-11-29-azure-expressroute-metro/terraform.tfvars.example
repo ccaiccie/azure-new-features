@@ -1,0 +1,22 @@
+# Copy this file to terraform.tfvars only if you want to customize values.
+# Keep all enable_* flags false for a zero-cost dry run.
+
+resource_group_name = "rg-er-metro-lab-demo"
+location            = "westeurope"
+
+# Safety flags (ALL default to false -> zero billable resources)
+enable_network           = false
+enable_metro_circuit     = false
+enable_metro_direct_port = false
+
+# Example official Metro peering location and supported provider
+# Verify live provider availability with:
+#   az network express-route list-service-providers
+metro_peering_location    = "Amsterdam Metro"
+service_provider_name     = "Megaport"
+circuit_bandwidth_in_mbps = 50
+sku_tier                  = "Standard"
+sku_family                = "MeteredData"
+
+# Optional zone-redundant gateway SKU (only created if enable_network = true)
+gateway_sku = "ErGw1AZ"
