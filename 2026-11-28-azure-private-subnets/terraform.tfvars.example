@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars to customize values.
+# Never commit terraform.tfvars or .tfstate files to source control.
+
+location              = "eastus"
+resource_group_name   = "rg-private-subnet-lab"
+vnet_name             = "vnet-private-subnet-lab"
+vnet_address_space    = ["10.20.0.0/16"]
+private_subnet_name   = "snet-workload-private"
+private_subnet_prefix = "10.20.1.0/24"
+
+# COST SAFETY SWITCH:
+# Keep false to deploy ONLY free scaffolding (Resource Group, VNet, Private Subnet).
+# Set to true ONLY when you are ready to test an explicit NAT Gateway and pay
+# Azure hourly/data-processed charges until you run `terraform destroy`.
+enable_nat_gateway = false
