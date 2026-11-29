@@ -50,3 +50,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-28-azure-firewall-policy-analytics](2026-11-28-azure-firewall-policy-analytics) | Azure Firewall Policy Analytics: Rule Analytics, Traffic Flows, Pricing and Safe Terraform Lab | Upload pending |
 | [2026-11-28-azure-private-subnets](./2026-11-28-azure-private-subnets) | Azure private subnets and default outbound access retirement: portal versus Terraform defaults, and an opt-in lab | Upload pending |
 | [2026-11-28-azure-app-gateway-mtls](./2026-11-28-azure-app-gateway-mtls) | Azure Application Gateway mutual TLS: Strict and Passthrough modes, SSL profiles, official limits, pricing, and an opt-in Terraform lab | Upload pending |
+| [2026-11-29-azure-app-gateway-private-link](./2026-11-29-azure-app-gateway-private-link) | Azure Application Gateway Private Link Explained: Architecture, Limits, Pricing and Lab | Upload pending |

@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars before running terraform plan/apply.
+# COST WARNING:
+# Application Gateway v2, Standard Public IP, and Private Endpoints bill hourly
+# until deleted. Leave both flags set to false to deploy only zero-cost VNet
+# and subnet scaffolding.
+
+location                   = "eastus"
+prefix                     = "ntlab-agwpl"
+enable_application_gateway = false
+enable_private_endpoint    = false
+is_manual_connection       = false
+block_public_inbound       = false
+sku_name                   = "Standard_v2"
