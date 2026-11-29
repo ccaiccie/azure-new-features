@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars before running terraform apply.
+#
+# COST WARNING:
+# Application Gateway WAF_v2 bills per gateway-hour and per capacity unit-hour
+# (partial hours are billed as full hours) until the gateway is deleted.
+# Leave deploy_application_gateway = false until you are ready to test,
+# and run `terraform destroy` immediately after your test session.
+
+deploy_application_gateway                = false
+location                                  = "eastus"
+resource_group_name                       = "rg-appgw-waf-lab"
+name_prefix                               = "wafdemo"
+waf_mode                                  = "Detection"
+rate_limit_threshold                      = 100
+rate_limit_duration                       = "OneMin"
+js_challenge_cookie_expiration_in_minutes = 30
