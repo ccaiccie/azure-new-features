@@ -1,0 +1,18 @@
+# Copy this file to terraform.tfvars and adjust as needed.
+# SAFE-BY-DEFAULT: Keep enable_vnet_tap, enable_collector, and enable_source_vm
+# set to false until you are ready to incur Azure hourly compute and TAP charges.
+
+location            = "eastus2"
+resource_group_name = "rg-vnet-tap-lab"
+
+enable_source_vm  = false
+enable_collector  = false
+collector_use_ilb = false
+enable_vnet_tap   = false
+
+tap_vxlan_port = 4789
+vm_size        = "Standard_D2s_v5"
+admin_username = "nettech"
+
+# Required only when enable_source_vm = true or enable_collector = true:
+# ssh_public_key = "ssh-ed25519 AAAA... your-key"
