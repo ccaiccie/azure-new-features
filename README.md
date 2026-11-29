@@ -58,3 +58,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-azure-application-security-groups](./2026-11-29-azure-application-security-groups) | Azure Application Security Groups (ASGs): role-based NSG rules, official limits, pricing, and a safe-by-default Terraform lab | Upload pending |
 | [2026-11-29-azure-cross-region-load-balancer](./2026-11-29-azure-cross-region-load-balancer) | Azure Cross-region Load Balancer (Global Tier): Architecture, Failover & Lab | Upload pending |
 | [2026-11-29-azure-expressroute-metro](./2026-11-29-azure-expressroute-metro) | Azure ExpressRoute Metro: High Resiliency, Direct Metro, Migration & Safe Terraform Lab | Upload pending |
+| [2026-11-29-azure-connection-monitor](./2026-11-29-azure-connection-monitor) | Azure Network Watcher Connection Monitor: Topology, KQL, Alerts and Terraform Lab | Upload pending |

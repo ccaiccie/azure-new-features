@@ -1,0 +1,15 @@
+# Safe-by-default flags: a default `terraform apply` creates ZERO billable resources.
+# Flip both to true only when you are ready to deploy and test in your own subscription,
+# then run `terraform destroy` immediately after finishing the lab.
+
+enable_network            = false
+enable_connection_monitor = false
+
+location                 = "eastus"
+resource_group_name      = "rg-connmon-lab"
+network_watcher_name     = "nw-connmon-lab-eastus"
+destination_fqdn         = "learn.microsoft.com"
+test_frequency_seconds   = 60
+failed_percent_threshold = 10
+rtt_ms_threshold         = 50
+# ssh_public_key         = "ssh-ed25519 AAAA... your-key-here"
