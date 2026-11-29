@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars to customize your lab.
+# Keep the opt-in flags set to false until you are ready to deploy ASGs and rules.
+
+resource_group_name = "rg-asg-lab-01"
+location            = "eastus2"
+
+# Safe defaults: zero ASGs, zero extra NSG rules, zero sample NICs created.
+enable_application_security_groups = false
+enable_nsg_rules                   = false
+enable_sample_nics                 = false

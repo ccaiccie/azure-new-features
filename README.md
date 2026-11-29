@@ -55,3 +55,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-azure-custom-ip-prefix](./2026-11-29-azure-custom-ip-prefix) | Azure Custom IP Address Prefixes (BYOIP): Onboarding, Models, Limits, Pricing and Safe Lab | Upload pending |
 | [2026-11-29-azure-lb-ha-ports](./2026-11-29-azure-lb-ha-ports) | Azure Load Balancer HA Ports Explained: All Ports, 5-Tuple Hashing, Floating IP and Terraform Lab | Upload pending |
 | [2026-11-29-azure-vnet-tap](./2026-11-29-azure-vnet-tap) | Azure Virtual Network TAP Explained: Packet Mirroring, VXLAN, Limits, Pricing & Safe Terraform Lab | Upload pending |
+| [2026-11-29-azure-application-security-groups](./2026-11-29-azure-application-security-groups) | Azure Application Security Groups (ASGs): role-based NSG rules, official limits, pricing, and a safe-by-default Terraform lab | Upload pending |
