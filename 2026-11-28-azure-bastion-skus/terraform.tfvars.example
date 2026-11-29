@@ -1,0 +1,32 @@
+# Copy this file to terraform.tfvars and adjust as needed.
+# By default, enable_bastion is FALSE so running terraform apply will NOT create a billable Bastion host.
+
+location            = "eastus2"
+resource_group_name = "rg-bastion-skus-lab"
+vnet_name           = "vnet-bastion-lab"
+
+# --- SAFE DEFAULT (No Bastion deployed) ---
+enable_bastion = false
+bastion_sku    = "Developer"
+
+# --- OPTION 1: Free Developer SKU (select regions only, e.g., eastus2) ---
+# enable_bastion = true
+# bastion_sku    = "Developer"
+
+# --- OPTION 2: Paid Standard SKU (BILLS HOURLY UNTIL DESTROYED) ---
+# enable_bastion        = true
+# bastion_sku           = "Standard"
+# bastion_scale_units   = 2
+# enable_tunneling      = true
+# enable_ip_connect     = true
+# enable_shareable_link = false
+# enable_file_copy      = true
+
+# --- OPTION 3: Paid Premium Private-Only + Session Recording (BILLS HOURLY UNTIL DESTROYED) ---
+# enable_bastion           = true
+# bastion_sku              = "Premium"
+# bastion_scale_units      = 2
+# enable_private_only      = true
+# enable_tunneling         = true
+# enable_ip_connect        = true
+# enable_session_recording = true
