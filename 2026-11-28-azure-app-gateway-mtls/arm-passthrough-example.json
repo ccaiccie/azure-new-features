@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "metadata": {
+    "description": "Reference ARM snippet for Application Gateway v2 mTLS Passthrough SSL profile using official API version 2025-03-01."
+  },
+  "sslProfileSnippet": {
+    "apiVersion": "2025-03-01",
+    "sslProfiles": [
+      {
+        "name": "mtls-passthrough-profile",
+        "properties": {
+          "clientAuthConfiguration": {
+            "verifyClientCertIssuerDN": false,
+            "verifyClientRevocation": "None",
+            "verifyClientAuthMode": "Passthrough"
+          }
+        }
+      }
+    ]
+  }
+}

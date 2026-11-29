@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars when you are ready to deploy in a sandbox subscription.
+# Keep enable_application_gateway = false until you are ready to incur Azure charges.
+
+enable_application_gateway           = false
+location                             = "eastus"
+resource_group_name                  = "rg-appgw-mtls-lab"
+prefix                               = "mtls-lab"
+sku_name                             = "Standard_v2"
+capacity                             = 1
+client_authentication_mode           = "Strict"
+verify_client_certificate_issuer_dn  = true
+verify_client_certificate_revocation = null
+
+# Local certificate paths (do NOT commit real keys or passwords)
+server_pfx_path            = "./certs/server.pfx"
+server_pfx_password        = "REPLACE_WITH_LOCAL_LAB_PASSWORD"
+trusted_client_ca_pem_path = "./certs/client-ca-chain.pem"
+
+# Replace with your own test backend FQDN
+backend_fqdn = "example.com"
