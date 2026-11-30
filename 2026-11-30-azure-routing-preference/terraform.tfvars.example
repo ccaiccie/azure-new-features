@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars and flip only the flags you want to test.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+
+location            = "eastus"
+resource_group_name = "rg-routing-pref-lab"
+name_prefix         = "rp-lab"
+
+enable_resource_group      = false
+enable_public_ip_internet  = false
+enable_public_ip_microsoft = false
+enable_public_ip_prefix    = false
+
+public_ip_prefix_length = 31
+zones                   = ["1", "2", "3"]
