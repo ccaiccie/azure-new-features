@@ -1,0 +1,33 @@
+# Safe-by-default configuration:
+# Leaving these flags false creates ZERO billable Azure resources.
+enable_network          = false
+enable_dns_resolver     = false
+enable_private_dns_zone = false
+
+# Region and naming
+location            = "eastus"
+resource_group_name = "rg-dns-resolver-lab"
+hub_vnet_name       = "vnet-hub-dns-lab"
+
+# Hub VNet and dedicated /28 delegated subnets (Microsoft.Network/dnsResolvers)
+hub_vnet_cidr        = "10.10.0.0/16"
+inbound_subnet_cidr  = "10.10.1.0/28"
+outbound_subnet_cidr = "10.10.2.0/28"
+
+# Restrict inbound UDP/TCP 53 to trusted on-premises or peered CIDRs
+allowed_dns_source_cidrs = ["10.100.0.0/16"]
+
+# Sample Private DNS zone and on-premises forwarding rule
+private_dns_zone_name = "azure.contoso.internal"
+onprem_forward_domain = "corp.contoso.local."
+onprem_dns_servers = [
+  {
+    ip_address = "10.100.0.2"
+    port       = 53
+  }
+]
+
+# WARNING: Enabling enable_dns_resolver provisions billable endpoints
+# ($180/month per inbound endpoint, $180/month per outbound endpoint,
+# $2.50/month per forwarding ruleset, prorated hourly until deleted).
+# Run `terraform destroy` immediately after testing.
