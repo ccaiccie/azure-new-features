@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars when you are ready to opt in.
+# By default, all enable_* flags are false so terraform apply creates ZERO billable resources.
+
+enable_resource_group    = false
+enable_public_ip_prefix  = false
+enable_derived_public_ip = false
+
+location               = "westus2"
+resource_group_name    = "rg-pip-prefix-lab"
+prefix_name            = "pip-prefix-lab"
+prefix_length          = 30 # /30 = 4 contiguous IPv4 addresses (official sizes: 28, 29, 30, 31)
+ip_version             = "IPv4"
+zones                  = ["1", "2", "3"]
+derived_public_ip_name = "pip-from-prefix-01"
