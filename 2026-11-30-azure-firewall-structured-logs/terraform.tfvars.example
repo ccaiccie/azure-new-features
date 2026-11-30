@@ -1,0 +1,36 @@
+# ==============================================================================
+# Azure Firewall Structured Logs Lab — Example Variables
+# ==============================================================================
+# Copy this file to terraform.tfvars ONLY if you intentionally want to opt in.
+#
+# COST WARNING:
+# Enabling Azure Firewall, Log Analytics workspaces, Storage accounts, or
+# Event Hubs can incur Azure charges. Always check the official pricing pages
+# before opting in, and run `terraform destroy` as soon as you finish testing:
+#   - https://azure.microsoft.com/pricing/details/azure-firewall/
+#   - https://azure.microsoft.com/pricing/details/monitor/
+# ==============================================================================
+
+# All opt-in flags default to false so `terraform apply` creates ZERO resources.
+enable_lab_network                        = false
+enable_log_analytics_workspace            = false
+enable_storage_destination                = false
+enable_eventhub_destination               = false
+enable_structured_logs_diagnostic_setting = false
+enable_legacy_diagnostics_setting         = false
+
+location          = "eastus"
+prefix            = "azfw-slog-lab"
+firewall_sku_tier = "Standard"
+
+# Official resource-specific categories (add AZFWIdpsSignature only on Premium,
+# and add AZFWFatFlow / AZFWFlowTrace or Policy Analytics aggregation categories
+# only when those features are enabled).
+structured_log_categories = [
+  "AZFWNetworkRule",
+  "AZFWNatRule",
+  "AZFWApplicationRule",
+  "AZFWThreatIntel",
+  "AZFWDnsQuery",
+  "AZFWFqdnResolveFailure",
+]
