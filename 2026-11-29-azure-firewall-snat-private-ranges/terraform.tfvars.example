@@ -1,0 +1,34 @@
+# Safe defaults: every enable_* flag is false.
+# Running `terraform apply` without editing this file creates ZERO Azure resources.
+
+location             = "eastus"
+resource_group_name  = "rg-azfw-snat-lab"
+firewall_policy_name = "afwp-snat-private-ranges-lab"
+firewall_policy_sku  = "Standard"
+
+# Step 1 (optional): policy-only dry run (no hourly Azure Firewall or Route Server)
+enable_resource_group  = false
+enable_firewall_policy = false
+
+# Step 2 (optional, hourly-billed): opt in only when you are ready to test and tear down
+enable_hub_network    = false
+enable_azure_firewall = false
+enable_route_server   = false
+
+# Custom private IP ranges for network rules ONLY (application rules always SNAT).
+# Keep "IANAPrivateRanges" in the list if you want to retain IANA RFC 1918 defaults.
+# Example RFC 5737 documentation prefix representing an internal registered public range:
+snat_private_ip_ranges = [
+  "IANAPrivateRanges",
+  "198.51.100.0/24",
+]
+
+# Official special values (uncomment ONE to test instead of the list above):
+# Never SNAT network rules (firewall cannot route directly to the Internet):
+# snat_private_ip_ranges = ["0.0.0.0/0"]
+#
+# Always SNAT network rules regardless of destination:
+# snat_private_ip_ranges = ["255.255.255.255/32"]
+
+# Auto-learn SNAT routes (requires Azure Route Server in the same VNet or a secured vHub):
+auto_learn_private_ranges_enabled = false
