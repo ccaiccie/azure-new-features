@@ -1,0 +1,25 @@
+# Safe-by-default configuration: all enable_* flags default to false.
+# Running terraform apply with these defaults creates ZERO resources and ZERO charges.
+
+location = "eastus2"
+prefix   = "ntpepol"
+
+# Step 1 (optional, free VNet/subnet shell): set to true to create RG, VNet, and PE subnet
+enable_network_foundation = false
+
+# Step 2 (optional): attach NSG and/or Route Table to the PE subnet
+enable_nsg         = false
+enable_route_table = false
+
+# Step 3 (optional, BILLABLE): creates Storage Account + Private Endpoint (hourly + data charges apply)
+enable_private_endpoint = false
+
+# Valid official values:
+#   "Disabled" (default)
+#   "Enabled" (both NSG and Route Table)
+#   "NetworkSecurityGroupEnabled"
+#   "RouteTableEnabled"
+private_endpoint_network_policies = "Disabled"
+
+# Only needed if enable_private_endpoint = true (must be globally unique, 3-24 lowercase alnum)
+storage_account_name = "ntpepollab000001"
