@@ -65,3 +65,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-azure-firewall-structured-logs](./2026-11-30-azure-firewall-structured-logs) | Azure Firewall Structured Logs: Resource-Specific Tables, KQL & Safe Lab | [YouTube](https://youtu.be/qhmI2sqz9pE) |
 | [2026-11-30-azure-routing-preference](./2026-11-30-azure-routing-preference) | Azure Routing Preference: Microsoft Network vs Internet for Public IPs & Safe Lab | [YouTube](https://youtu.be/dm-3lbWeqTk) |
 | [2026-11-30-azure-public-ip-prefix](./2026-11-30-azure-public-ip-prefix) | Azure Public IP Prefixes: Contiguous Standard IPs, Sizes and Safe Lab | Upload pending |
+| [2026-11-30-azure-accelerated-networking](./2026-11-30-azure-accelerated-networking) | Azure Accelerated Networking: SR-IOV NICs, Latency, Limits and Safe Lab | Upload pending |

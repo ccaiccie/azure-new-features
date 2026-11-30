@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars to customize.
+# SAFE BY DEFAULT: all enable_* flags default to false so terraform apply
+# creates ZERO resources and incurs ZERO charges until you opt in.
+
+location            = "eastus2"
+resource_group_name = "rg-accelnet-lab"
+vnet_name           = "vnet-accelnet-lab"
+nic_name            = "nic-accelnet-lab-01"
+
+# Step 1 (Optional): create Resource Group, VNet, and Subnet
+enable_network_foundation = false
+
+# Step 2 (Optional): create NIC with Accelerated Networking enabled
+enable_accelerated_nic         = false
+accelerated_networking_enabled = true
+ip_forwarding_enabled          = false
+
+# Step 3 (BILLABLE OPT-IN): create a supported Linux VM + managed OS disk
+# Verify SKU availability in your region with:
+#   az vm list-skus --location eastus2 --size Standard_D2s_v5 --output table
+enable_test_vm = false
+vm_name        = "vm-accelnet-lab-01"
+vm_size        = "Standard_D2s_v5"
+admin_username = "azureuser"
+# ssh_public_key = "ssh-ed25519 AAAA... your-key-comment"
