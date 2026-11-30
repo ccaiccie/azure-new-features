@@ -61,4 +61,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-29-azure-connection-monitor](./2026-11-29-azure-connection-monitor) | Azure Network Watcher Connection Monitor: Topology, KQL, Alerts and Terraform Lab | [YouTube](https://youtu.be/4R4zODRhTRA) |
 | [2026-11-29-azure-avnm-routing-configurations](./2026-11-29-azure-avnm-routing-configurations) | Azure Virtual Network Manager Routing Configurations: Centralized UDRs, Usage Modes & Safe Lab | [YouTube](https://youtu.be/JivpNQ86rP4) |
 | [2026-11-29-azure-avnm-ipam](./2026-11-29-azure-avnm-ipam) | Azure Virtual Network Manager IPAM: Pools, Static CIDRs, Allocations & Safe Lab | [YouTube](https://youtu.be/38yrtTmlqcQ) |
-| [2026-11-29-azure-firewall-snat-private-ranges](./2026-11-29-azure-firewall-snat-private-ranges) | Azure Firewall SNAT Private Ranges: RFC 1918 Defaults, Overrides, Auto-Learn & Safe Lab | Upload pending |
+| [2026-11-29-azure-firewall-snat-private-ranges](./2026-11-29-azure-firewall-snat-private-ranges) | Azure Firewall SNAT Private Ranges: RFC 1918 Defaults, Overrides, Auto-Learn & Safe Lab | [YouTube](https://youtu.be/RvTVvwt2t2U) |
