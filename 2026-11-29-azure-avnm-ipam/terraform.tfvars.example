@@ -1,0 +1,24 @@
+# Copy this file to terraform.tfvars and toggle only the flags you want to test.
+# All flags default to false for zero-cost safety.
+
+enable_network_manager  = false
+enable_ipam_pool        = false
+enable_child_pool       = false
+enable_static_cidr      = false
+enable_vnet_association = false
+
+location             = "eastus"
+vnet_location        = "westus2"
+resource_group_name  = "rg-avnm-ipam-lab"
+network_manager_name = "vnm-ipam-lab"
+
+root_pool_name      = "ipam-pool-root"
+root_pool_prefixes  = ["10.0.0.0/16"]
+child_pool_name     = "ipam-pool-prod-west"
+child_pool_prefixes = ["10.0.16.0/20"]
+
+static_cidr_name     = "static-onprem-hq"
+static_cidr_prefixes = ["10.0.0.0/22"]
+
+vnet_name     = "vnet-ipam-spoke-demo"
+vnet_ip_count = "256"
