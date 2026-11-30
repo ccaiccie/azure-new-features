@@ -1,0 +1,36 @@
+# Safe-by-default configuration: creates ZERO Azure resources and incurs $0.00.
+# Copy to terraform.tfvars only if you want to customize values.
+# Never commit terraform.tfvars or state files.
+
+enable_virtual_wan        = false
+enable_hub                = false
+enable_spoke_connection   = false
+enable_custom_route_table = false
+enable_routing_intent     = false
+
+location                    = "eastus"
+resource_group_name         = "rg-vwan-lab-eastus"
+virtual_wan_name            = "vwan-lab-global"
+virtual_wan_type            = "Standard"
+virtual_hub_name            = "vhub-lab-eastus"
+virtual_hub_address_prefix  = "10.200.0.0/23" # Use /22 or larger if deploying Azure Firewall in the hub
+hub_routing_preference      = "ExpressRoute"
+spoke_vnet_name             = "vnet-spoke-app-eastus"
+spoke_vnet_address_space    = ["10.201.0.0/16"]
+spoke_subnet_address_prefix = "10.201.1.0/24"
+
+# --- Opt-in Example A: Custom Route Table mode (billable hub!) ---
+# enable_virtual_wan        = true
+# enable_hub                = true
+# enable_spoke_connection   = true
+# enable_custom_route_table = true
+# enable_routing_intent     = false
+
+# --- Opt-in Example B: Routing Intent mode (billable hub + Azure Firewall!) ---
+# Requires virtual_hub_address_prefix = "10.200.0.0/22" and an existing hub firewall/NVA ID.
+# enable_virtual_wan         = true
+# enable_hub                 = true
+# enable_spoke_connection    = true
+# enable_custom_route_table  = false
+# enable_routing_intent      = true
+# routing_intent_next_hop_id = "/subscriptions/<sub-id>/resourceGroups/<rg>/providers/Microsoft.Network/azureFirewalls/<fw-name>"
