@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars to customize.
+# SAFE BY DEFAULT: keep both flags false to verify plans with zero Azure charges.
+# WARNING: Enabling enable_route_server deploys a billable Azure Route Server
+# and Standard Static Public IP that bill continuously per hour until destroyed.
+
+enable_network        = false
+enable_route_server   = false
+enable_bgp_connection = false
+
+location                   = "eastus"
+resource_group_name        = "rg-routeserver-lab"
+vnet_name                  = "vnet-hub-rs"
+vnet_address_space         = ["10.10.0.0/16"]
+route_server_subnet_prefix = "10.10.1.0/26"
+nva_subnet_prefix          = "10.10.0.0/24"
+
+route_server_name                = "ars-hub-lab"
+public_ip_name                   = "pip-ars-hub-lab"
+branch_to_branch_traffic_enabled = false
+hub_routing_preference           = "ExpressRoute"
+
+nva_peer_name = "peer-nva-hub-01"
+nva_peer_asn  = 65001
+nva_peer_ip   = "10.10.0.4"
