@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars only when you are ready to opt in.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+
+enable_network_base     = false
+enable_storage_target   = false
+enable_private_dns_zone = false
+enable_private_endpoint = false
+enable_dns_zone_group   = false
+
+location              = "eastus2"
+resource_group_name   = "rg-pe-dns-zone-group-lab"
+vnet_name             = "vnet-pe-dns-lab"
+storage_account_name  = "stpednslabdemo001" # Must be globally unique if enabled
+private_dns_zone_name = "privatelink.blob.core.windows.net"
+private_endpoint_name = "pe-blob-dns-lab"
+dns_zone_group_name   = "default"
