@@ -1,0 +1,25 @@
+# Safe-by-default example variables file.
+# Copy to terraform.tfvars ONLY if you intend to deploy into an isolated non-production lab subscription.
+# WARNING: Never point this lab at production load balancers or production backends.
+# Standard Load Balancer and Standard Public IP incur Azure charges when deployed.
+
+enable_lab_network                = false
+enable_standard_lb                = false
+enable_lb_rule_tcp_reset          = false
+enable_inbound_nat_rule_tcp_reset = false
+enable_outbound_rule_tcp_reset    = false
+
+location            = "eastus2"
+resource_group_name = "rg-lab-alb-tcpreset-demo"
+name_prefix         = "lab-alb-tcprst"
+
+# Official Standard Load Balancer ranges:
+# - Load-balancing rules: 4 to 100 minutes (default 4)
+# - Inbound NAT rules:    4 to 100 minutes (default 4)
+# - Outbound rules:       4 to 120 minutes (default 4)
+lb_rule_idle_timeout_minutes       = 15
+lb_rule_enable_tcp_reset           = true
+nat_rule_idle_timeout_minutes      = 10
+nat_rule_enable_tcp_reset          = true
+outbound_rule_idle_timeout_minutes = 20
+outbound_rule_enable_tcp_reset     = true

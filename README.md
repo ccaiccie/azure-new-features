@@ -76,3 +76,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-azure-lb-insights](./2026-12-01-azure-lb-insights) | Azure Load Balancer Insights: Metrics, Health Signals and Safe Lab | |
 | [2026-12-01-azure-bastion-shareable-links](./2026-12-01-azure-bastion-shareable-links) | Azure Bastion Shareable Links: Guest Access, Limits and Safe Lab | |
 | [2026-12-01-azure-expressroute-vnet-gateways](./2026-12-01-azure-expressroute-vnet-gateways) | ExpressRoute Virtual Network Gateways: SKUs, Limits and Safe Lab | |
+| [2026-12-01-azure-lb-tcp-reset-idle-timeout](./2026-12-01-azure-lb-tcp-reset-idle-timeout) | Azure Load Balancer TCP Reset and Idle Timeout: Limits and Safe Lab | |
