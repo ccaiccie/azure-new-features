@@ -1,0 +1,16 @@
+# Copy to terraform.tfvars only if you intentionally want to opt in.
+# By default, every enable_* flag is false so terraform apply creates zero resources.
+
+enable_resource_group         = false
+enable_storage_account        = false
+enable_storage_firewall_rules = false
+
+location                 = "eastus2"
+resource_group_name      = "rg-storage-ipv6-lab"
+storage_account_prefix   = "stipv6lab"
+account_replication_type = "LRS"
+
+# Replace with your own lab egress IP before setting enable_storage_firewall_rules = true.
+allowed_ip_rules = [
+  "203.0.113.10"
+]

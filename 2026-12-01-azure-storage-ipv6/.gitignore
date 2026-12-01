@@ -1,0 +1,24 @@
+# Local Terraform state and provider cache
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files that may contain environment-specific values
+*.tfvars
+!terraform.tfvars.example
+
+# Secrets, keys, and local scratch files
+*.pem
+*.key
+.env
+.env.*
+vm/
+*.vhdx
+*.vhd
+*.log
