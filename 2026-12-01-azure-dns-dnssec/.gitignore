@@ -1,0 +1,22 @@
+# Local Terraform directories and state files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets, keys, and VM artifacts (never commit)
+*.pem
+*.key
+*.pfx
+*.vhdx
+*.vhd
+vm/
+.env

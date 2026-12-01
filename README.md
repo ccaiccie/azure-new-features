@@ -71,3 +71,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-azure-private-dns-vnet-links](./2026-11-30-azure-private-dns-vnet-links) | Azure Private DNS Virtual Network Links: Auto-Registration and Safe Lab | |
 | [2026-12-01-azure-peering-service](./2026-12-01-azure-peering-service) | Azure Peering Service: Partner Connectivity, Metrics and Safe Lab | |
 | [2026-12-01-azure-storage-ipv6](./2026-12-01-azure-storage-ipv6) | IPv6 Support for Azure Storage: Native Endpoints, Firewall and Safe Lab | |
+| [2026-12-01-azure-dns-dnssec](./2026-12-01-azure-dns-dnssec) | Azure Public DNS DNSSEC: Zone Signing, DS Records and Safe Lab | |

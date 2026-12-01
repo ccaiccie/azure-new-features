@@ -1,0 +1,15 @@
+# Safe-by-default example values for the Azure Public DNS DNSSEC lab.
+# Copy to terraform.tfvars only if you intend to opt in against a non-production test domain.
+# Never commit terraform.tfvars or state files.
+
+enable_resource_group  = false
+enable_parent_dns_zone = false
+enable_child_dns_zone  = false
+enable_sample_a_record = false
+
+resource_group_name = "rg-azure-dns-dnssec-lab"
+location            = "eastus"
+parent_zone_name    = "dnssec-lab.example.com"
+child_zone_label    = "secure"
+sample_record_name  = "server1"
+sample_record_ipv4  = "203.0.113.10"
