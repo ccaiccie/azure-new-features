@@ -1,0 +1,18 @@
+# Copy this file to terraform.tfvars ONLY if you intentionally want to opt in.
+# By default, every enable_* flag is false and Terraform creates 0 billable resources.
+#
+# WARNING: Do NOT point this lab at a production Load Balancer and do NOT
+# generate production traffic from this lab. Run `terraform destroy` when done.
+
+location = "eastus"
+prefix   = "lbi-lab"
+
+enable_lab_network        = false
+enable_standard_lb        = false
+enable_diagnostic_setting = false
+enable_metric_alerts      = false
+
+log_retention_days        = 30
+probe_port                = 80
+probe_interval_seconds    = 15
+probe_unhealthy_threshold = 2

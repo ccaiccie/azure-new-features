@@ -73,3 +73,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-azure-storage-ipv6](./2026-12-01-azure-storage-ipv6) | IPv6 Support for Azure Storage: Native Endpoints, Firewall and Safe Lab | |
 | [2026-12-01-azure-dns-dnssec](./2026-12-01-azure-dns-dnssec) | Azure Public DNS DNSSEC: Zone Signing, DS Records and Safe Lab | |
 | [2026-12-01-azure-dns-alias-records](./2026-12-01-azure-dns-alias-records) | Azure DNS Alias Records: Apex Targets, Resource Pointers and Lab | |
+| [2026-12-01-azure-lb-insights](./2026-12-01-azure-lb-insights) | Azure Load Balancer Insights: Metrics, Health Signals and Safe Lab | |
