@@ -1,0 +1,19 @@
+# Safe-by-default settings: zero billable Load Balancers, NAT Gateways, or Public IPs.
+resource_group_name = "rg-az-lb-nat-lab"
+location            = "eastus"
+
+# Keep both flags false for zero-cost planning and base VNet inspection.
+# Set either flag to true only when you intentionally want to test paid resources,
+# and run `terraform destroy` the same day.
+enable_load_balancer = false
+enable_nat_gateway   = false
+
+# Optional settings when enable_load_balancer = true
+lb_private_ip_address = "10.40.1.10"
+lb_probe_port         = 8080
+
+# Optional settings when enable_nat_gateway = true
+nat_gateway_sku_name             = "Standard" # or "StandardV2" (zone-redundant)
+nat_gateway_zone                 = "1"        # used only for Standard SKU
+nat_gateway_idle_timeout_minutes = 4          # recommended default (4-120)
+public_ip_prefix_length          = 30         # /30 = 4 contiguous IPs (max /28 = 16 IPs)
