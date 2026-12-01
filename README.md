@@ -67,4 +67,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-azure-public-ip-prefix](./2026-11-30-azure-public-ip-prefix) | Azure Public IP Prefixes: Contiguous Standard IPs, Sizes and Safe Lab | [YouTube](https://youtu.be/wkUqfwjh2Zw) |
 | [2026-11-30-azure-accelerated-networking](./2026-11-30-azure-accelerated-networking) | Azure Accelerated Networking: SR-IOV NICs, Latency, Limits and Safe Lab | [YouTube](https://youtu.be/a2qIMNSONWI) |
 | [2026-11-30-azure-pe-network-policies](./2026-11-30-azure-pe-network-policies) | Azure Private Endpoint Network Policies: NSG, UDR, and Safe Lab | [YouTube](https://youtu.be/bDdtZ6v48_Q) |
-| [2026-11-30-azure-pe-dns-zone-groups](./2026-11-30-azure-pe-dns-zone-groups) | Azure Private Endpoint DNS Zone Groups: Name Resolution and Safe Lab | Upload pending |
+| [2026-11-30-azure-pe-dns-zone-groups](./2026-11-30-azure-pe-dns-zone-groups) | Azure Private Endpoint DNS Zone Groups: Name Resolution and Safe Lab | [YouTube](https://youtu.be/intPBjuJCiU) |
