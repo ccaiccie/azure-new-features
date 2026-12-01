@@ -1,0 +1,20 @@
+# Terraform state, local overrides, and provider cache
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# Local secrets, keys, and VM artifacts
+*.pem
+*.key
+*.ppk
+*.pub
+.env
+vm/
+*.vhdx
+*.vhd
+*.iso

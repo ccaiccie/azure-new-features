@@ -1,0 +1,15 @@
+# Safe-by-default example variables file.
+# Copy to terraform.tfvars ONLY in an isolated non-production sandbox subscription.
+# WARNING: Do NOT enable shareable links on a production Bastion host or point this lab at a production VM.
+
+enable_lab_network     = false
+enable_bastion_host    = false
+enable_shareable_links = false
+enable_demo_vm         = false
+
+location    = "eastus2"
+name_prefix = "bastion-sl-lab"
+bastion_sku = "Standard"
+
+# If you set enable_demo_vm = true, supply your own SSH public key string:
+# admin_ssh_public_key = "ssh-ed25519 AAAA... lab@example"
