@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only if you intend to test in a non-production subscription.
+# Keep all enable_* flags set to false for zero-resource planning and validation.
+
+enable_resource_group         = false
+enable_peering_service        = false
+enable_peering_service_prefix = false
+
+resource_group_name = "rg-peering-service-lab"
+location            = "eastus"
+
+peering_service_name              = "ps-branch-lab-01"
+peering_service_location          = "Virginia"
+peering_service_provider          = "REPLACE_WITH_PARTNER_NAME"
+provider_primary_peering_location = "REPLACE_WITH_PRIMARY_LOCATION"
+provider_backup_peering_location  = ""
+
+prefix_resource_name = "prefix-branch-01"
+# RFC 5737 documentation placeholder. Never attach production prefixes in a lab.
+public_ipv4_prefix         = "203.0.113.0/24"
+peering_service_prefix_key = "00000000-0000-0000-0000-000000000000"

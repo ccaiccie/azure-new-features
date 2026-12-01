@@ -69,3 +69,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-11-30-azure-pe-network-policies](./2026-11-30-azure-pe-network-policies) | Azure Private Endpoint Network Policies: NSG, UDR, and Safe Lab | [YouTube](https://youtu.be/bDdtZ6v48_Q) |
 | [2026-11-30-azure-pe-dns-zone-groups](./2026-11-30-azure-pe-dns-zone-groups) | Azure Private Endpoint DNS Zone Groups: Name Resolution and Safe Lab | [YouTube](https://youtu.be/intPBjuJCiU) |
 | [2026-11-30-azure-private-dns-vnet-links](./2026-11-30-azure-private-dns-vnet-links) | Azure Private DNS Virtual Network Links: Auto-Registration and Safe Lab | |
+| [2026-12-01-azure-peering-service](./2026-12-01-azure-peering-service) | Azure Peering Service: Partner Connectivity, Metrics and Safe Lab | |
