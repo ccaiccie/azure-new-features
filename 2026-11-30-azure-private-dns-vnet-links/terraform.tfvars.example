@@ -1,0 +1,23 @@
+# Safe-by-default example variables.
+# Keep all enable_* flags false for a zero-resource dry run.
+# Set them to true ONLY when you are ready to deploy into your own Azure subscription
+# and remember to run `terraform destroy` immediately after testing.
+
+location              = "eastus2"
+resource_group_name   = "rg-pdns-vnet-links-lab"
+private_dns_zone_name = "corp.internal.example"
+
+registration_vnet_name = "vnet-pdns-reg-lab"
+registration_vnet_cidr = "10.40.0.0/16"
+
+resolution_vnet_name = "vnet-pdns-res-lab"
+resolution_vnet_cidr = "10.41.0.0/16"
+
+# Opt-in flags (all default to false in variables.tf):
+enable_network_base      = false
+enable_private_dns_zone  = false
+enable_registration_link = false
+enable_resolution_link   = false
+enable_sample_a_record   = false
+
+resolution_link_policy = "Default"
