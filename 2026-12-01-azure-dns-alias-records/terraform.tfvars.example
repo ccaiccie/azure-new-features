@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars and opt in ONLY inside an isolated sandbox subscription.
+# WARNING: Never point a production DNS zone at a lab resource.
+
+location            = "eastus"
+resource_group_name = "rg-azure-dns-alias-lab"
+dns_zone_name       = "lab-alias-example.com"
+record_ttl          = 300
+same_zone_target_ip = "10.10.10.10"
+
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+enable_dns_zone        = false
+enable_public_ip_alias = false
+enable_same_zone_alias = false
+enable_apex_alias      = false
