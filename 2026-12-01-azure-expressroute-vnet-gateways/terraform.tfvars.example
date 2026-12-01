@@ -1,0 +1,26 @@
+# Safe-by-default example variables file.
+# Copy to terraform.tfvars only if you intend to test in an isolated non-production subscription.
+# Keep all enable_* flags false for zero-cost planning and validation.
+
+enable_resource_group          = false
+enable_vnet_and_gateway_subnet = false
+enable_public_ip               = false
+enable_expressroute_gateway    = false
+
+resource_group_name = "rg-er-gw-lab"
+location            = "eastus"
+vnet_name           = "vnet-er-gw-lab"
+vnet_address_space  = ["10.240.0.0/16"]
+
+# /27 or larger for most configs; /26 or larger if connecting 16 ExpressRoute circuits.
+gateway_subnet_prefixes = ["10.240.255.0/26"]
+workload_subnet_prefix  = "10.240.1.0/24"
+
+public_ip_name  = "pip-er-gw-lab"
+public_ip_zones = ["1", "2", "3"]
+
+gateway_name = "ergw-lab-01"
+gateway_sku  = "ErGw1AZ"
+
+remote_vnet_traffic_enabled = false
+virtual_wan_traffic_enabled = false
