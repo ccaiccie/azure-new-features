@@ -1,0 +1,30 @@
+# Safe-by-default settings: every enable_* flag defaults to false.
+# Running terraform apply with these defaults creates ZERO billable resources.
+# WARNING: Never attach this lab to a production Load Balancer or expose a production VM.
+
+enable_resource_group        = false
+enable_network_and_lb        = false
+enable_single_vm_nat_rule    = false
+enable_backend_pool_nat_rule = false
+enable_sample_vm             = false
+
+location            = "eastus"
+resource_group_name = "rg-lb-inbound-nat-lab"
+
+# Replace this RFC 5737 documentation IP with your own /32 public IP before opting in.
+allowed_source_cidr = "203.0.113.10/32"
+
+# Inbound NAT rule V1 (1:1 single-VM mapping)
+single_vm_frontend_port = 221
+single_vm_backend_port  = 22
+
+# Inbound NAT rule V2 (backend-pool port range mapping)
+pool_frontend_port_start = 500
+pool_frontend_port_end   = 519
+pool_backend_port        = 443
+idle_timeout_minutes     = 4
+
+# Optional sample VM (only created if enable_sample_vm = true AND ssh_public_key is set)
+vm_size        = "Standard_B1s"
+admin_username = "azureuser"
+ssh_public_key = ""

@@ -1,0 +1,24 @@
+# Terraform local state and plugins
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files with local overrides or keys (keep terraform.tfvars.example)
+terraform.tfvars
+*.auto.tfvars
+
+# Never commit keys, secrets, or VM images
+*.pem
+*.key
+*.pub
+*.vhdx
+*.vhd
+vm/
+.env
