@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars only if you intentionally want to change flags.
+# Keep all enable_* flags set to false for a zero-cost plan and walkthrough.
+
+enable_foundation       = false
+enable_storage_account  = false
+enable_private_endpoint = false
+enable_private_dns_zone = false
+
+location                      = "eastus"
+name_prefix                   = "pllab"
+pe_network_policies           = "Disabled" # Disabled | Enabled | NetworkSecurityGroupEnabled | RouteTableEnabled
+storage_public_access_enabled = true       # Set false ONLY after proving private DNS & private endpoint traffic
+is_manual_connection          = false      # Set true to test the Pending / manual approval workflow
