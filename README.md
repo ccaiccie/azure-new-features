@@ -82,3 +82,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-azure-lb-outbound-rules](./2026-12-01-azure-lb-outbound-rules) | Azure Load Balancer Outbound Rules: SNAT Ports and Safe Lab | |
 | [2026-12-01-azure-lb-health-probes](./2026-12-01-azure-lb-health-probes) | Azure Load Balancer Health Probes: Protocols, Ports and Safe Lab | |
 | [2026-12-02-azure-appgw-health-probes](./2026-12-02-azure-appgw-health-probes) | Azure Application Gateway Health Probes: Protocols, Ports and Safe Lab | |
+| [2026-12-02-azure-appgw-rewrites](./2026-12-02-azure-appgw-rewrites) | Azure Application Gateway Rewrites: Headers, URLs and Safe Lab | |

@@ -1,0 +1,20 @@
+# Terraform local state and cache
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+crash.log
+crash.*.log
+
+# Secrets, keys, and VM images
+*.pem
+*.key
+*.pfx
+*.vhdx
+vm/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

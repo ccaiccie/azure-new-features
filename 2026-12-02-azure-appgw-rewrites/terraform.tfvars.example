@@ -1,0 +1,14 @@
+# Safe-by-default lab configuration.
+# Leave both flags false to verify with zero billable Azure resources.
+# WARNING: Never point this lab at a production Application Gateway.
+
+enable_lab_network        = false
+enable_app_gateway        = false
+enable_path_based_reroute = false
+
+location            = "eastus2"
+prefix              = "appgw-rw-lab"
+sku_name            = "Standard_v2"
+sku_tier            = "Standard_v2"
+backend_fqdn        = "backend.example.com"
+rewrite_public_host = "app.example.com"
