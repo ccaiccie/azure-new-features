@@ -1,0 +1,24 @@
+# Safe-by-default lab configuration.
+# Leave all enable_* flags set to false to keep terraform apply at zero billable resources.
+# WARNING: Never attach this lab to a production Application Gateway or modify production probes.
+
+enable_resource_group      = false
+enable_network             = false
+enable_application_gateway = false
+
+location = "eastus2"
+prefix   = "appgw-probe-lab"
+
+# Example RFC 5737 documentation IPs (replace with your isolated lab backend IPs if deploying)
+backend_ip_addresses = ["192.0.2.10", "192.0.2.11"]
+
+probe_protocol            = "Http"
+probe_host                = "app-health.contoso.example"
+probe_path                = "/healthz"
+probe_port                = 8080
+probe_interval_seconds    = 30
+probe_timeout_seconds     = 30
+probe_unhealthy_threshold = 3
+probe_min_servers         = 0
+probe_match_status_codes  = ["200-399"]
+probe_match_body          = ""
