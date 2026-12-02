@@ -1,0 +1,29 @@
+# Copy to terraform.tfvars if you want to customize values.
+# SAFE BY DEFAULT: keep every enable_* flag false until you intentionally opt in.
+
+enable_resource_group          = false
+enable_traffic_manager_profile = false
+enable_external_endpoints      = false
+enable_nested_profile          = false
+
+resource_group_name     = "rg-tm-lab-demo"
+resource_group_location = "eastus"
+
+profile_name           = "tm-profile-lab-demo"
+dns_relative_name      = "tm-lab-demo-unique-001"
+dns_ttl                = 60
+traffic_routing_method = "Priority"
+
+monitor_protocol            = "HTTPS"
+monitor_port                = 443
+monitor_path                = "/health"
+monitor_interval_in_seconds = 30
+monitor_timeout_in_seconds  = 10
+monitor_tolerated_failures  = 3
+
+primary_external_target   = "app-primary.example.com"
+secondary_external_target = "app-secondary.example.com"
+
+child_profile_name      = "tm-child-lab-demo"
+child_dns_relative_name = "tm-child-lab-demo-unique-001"
+min_child_endpoints     = 1
