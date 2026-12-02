@@ -1,0 +1,20 @@
+# Safe-by-default example variables file.
+# Copy to terraform.tfvars ONLY in a non-production sandbox subscription.
+# Every enable_* flag defaults to false so terraform apply creates zero resources until you opt in.
+
+enable_lab_network      = false
+enable_custom_deny_rule = false
+enable_lab_vm           = false
+enable_network_watcher  = false
+
+location            = "eastus"
+resource_group_name = "rg-ipflow-lab"
+vnet_name           = "vnet-ipflow-lab"
+subnet_name         = "snet-ipflow-lab"
+nsg_name            = "nsg-ipflow-lab"
+vm_name             = "vm-ipflow-lab"
+vm_size             = "Standard_B1s"
+admin_username      = "azurelab"
+
+# Replace with your own SSH public key ONLY if you set enable_lab_vm = true:
+admin_ssh_public_key = ""
