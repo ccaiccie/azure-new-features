@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars only if you intend to test against an Azure subscription.
+# Keep all enable_* flags false for zero-cost planning and validation.
+
+subscription_id     = ""
+location            = "eastus"
+resource_group_name = "rg-arc-multicloud-security-lab"
+
+# Safe-by-default flags (all false by default)
+enable_resource_group         = false
+enable_arc_private_link_scope = false
+enable_policy_assignment      = false
+
+# Optional settings used only when the matching enable_* flag is set to true
+arc_private_link_scope_name           = "pls-arc-multicloud-lab"
+arc_pls_public_network_access_enabled = true
+policy_assignment_name                = "arc-multicloud-baseline-audit"
+policy_definition_id                  = ""
