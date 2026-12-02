@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars only if you intentionally want to opt in.
+# COST WARNING: Azure Firewall Basic and Standard Public IPs incur hourly and data-processing charges.
+# Leave all enable_* flags set to false for a zero-cost dry-run plan.
+
+location            = "eastus"
+resource_group_name = "rg-azfw-basic-lab"
+vnet_name           = "vnet-azfw-basic-lab"
+firewall_name       = "afw-basic-lab"
+firewall_policy_name = "afwp-basic-lab"
+
+enable_network_foundation = false
+enable_firewall_policy    = false
+enable_firewall_basic     = false
+enable_workload_udr       = false
