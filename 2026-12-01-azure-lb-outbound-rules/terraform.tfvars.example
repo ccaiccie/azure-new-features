@@ -1,0 +1,18 @@
+# Safe-by-default example variables.
+# Keep all enable_* flags set to false until you explicitly opt in
+# inside an isolated non-production lab subscription.
+
+location    = "eastus"
+name_prefix = "lab-alb-outbound"
+
+enable_lab_foundation                  = false
+enable_load_balancer                   = false
+enable_public_ip_prefix                = false
+enable_inbound_rule_with_disabled_snat = false
+enable_outbound_rule                   = false
+
+# Outbound rule tuning (used only when enable_outbound_rule = true)
+outbound_protocol        = "All"
+allocated_outbound_ports = 1024
+idle_timeout_in_minutes  = 4
+enable_tcp_reset         = true

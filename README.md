@@ -79,3 +79,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-01-azure-lb-tcp-reset-idle-timeout](./2026-12-01-azure-lb-tcp-reset-idle-timeout) | Azure Load Balancer TCP Reset and Idle Timeout: Limits and Safe Lab | |
 | [2026-12-01-azure-lb-inbound-nat-rules](./2026-12-01-azure-lb-inbound-nat-rules) | Azure Load Balancer Inbound NAT Rules: Ports, Mapping and Safe Lab | |
 | [2026-12-01-azure-ip-flow-verify](./2026-12-01-azure-ip-flow-verify) | Network Watcher IP Flow Verify: NSG Tests and Safe Lab | |
+| [2026-12-01-azure-lb-outbound-rules](./2026-12-01-azure-lb-outbound-rules) | Azure Load Balancer Outbound Rules: SNAT Ports and Safe Lab | |
