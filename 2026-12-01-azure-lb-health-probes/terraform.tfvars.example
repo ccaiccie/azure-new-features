@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars only when you are ready to test in a non-production sandbox.
+# All enable_* flags default to false so terraform apply creates zero billable resources by default.
+# WARNING: Do NOT point this lab at a production resource group or production Load Balancer.
+
+enable_lab         = false
+enable_tcp_probe   = false
+enable_http_probe  = false
+enable_https_probe = false
+enable_lb_rule     = false
+
+location               = "eastus2"
+resource_group_name    = "rg-azlb-probes-lab"
+lb_name                = "lb-azlb-probes-lab"
+public_ip_name         = "pip-azlb-probes-lab"
+probe_interval_seconds = 15
+probe_number_of_probes = 2
+http_request_path      = "/healthz"
