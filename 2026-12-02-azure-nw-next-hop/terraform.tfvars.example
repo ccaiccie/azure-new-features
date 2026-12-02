@@ -1,0 +1,18 @@
+# Safe-by-default configuration: all enable_* flags are false.
+# Running terraform apply with these defaults creates ZERO billable resources.
+
+enable_network_foundation = false
+enable_route_table_demo   = false
+enable_test_vms           = false
+
+location            = "eastus"
+resource_group_name = "rg-nw-nexthop-lab"
+vnet_name           = "vnet-nexthop-lab"
+subnet_name         = "snet-workload"
+vm_private_ip       = "10.0.0.4"
+nva_private_ip      = "10.0.0.5"
+vm_size             = "Standard_B1s"
+admin_username      = "labadmin"
+
+# Never commit a real SSH public key. If opting into enable_test_vms = true, pass via:
+#   export TF_VAR_admin_ssh_public_key="$(cat ~/.ssh/id_ed25519.pub)"
