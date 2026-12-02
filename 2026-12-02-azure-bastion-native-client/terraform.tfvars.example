@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars only if you intentionally want to opt in.
+# WARNING: Azure Bastion hourly pricing starts from the moment Bastion is deployed,
+# regardless of outbound data usage, per the official Microsoft Learn documentation.
+# Leave every enable_* flag set to false to keep this lab at zero billable resources.
+
+enable_lab_resources         = false
+enable_bastion_host          = false
+enable_bastion_nsg           = false
+enable_native_client_support = false
+enable_ip_based_connection   = false
+
+location            = "eastus2"
+resource_group_name = "rg-bastion-native-client-lab"
+vnet_name           = "vnet-bastion-native-lab"
+bastion_host_name   = "bas-native-client-lab"
+bastion_sku         = "Standard"
+bastion_scale_units = 2
