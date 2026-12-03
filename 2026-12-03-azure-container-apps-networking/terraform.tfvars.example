@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only if you explicitly want to override defaults.
+# Every enable_* flag defaults to false so terraform apply creates zero billable resources.
+
+location                     = "eastus"
+resource_group_name          = "rg-aca-net-lab"
+vnet_name                    = "vnet-aca-net-lab"
+vnet_address_space           = ["10.0.0.0/16"]
+infrastructure_subnet_prefix = "10.0.0.0/23"
+firewall_subnet_prefix       = "10.0.2.0/26"
+app_gateway_subnet_prefix    = "10.0.3.0/24"
+environment_name             = "cae-aca-net-lab"
+internal_only                = true
+container_app_name           = "ca-quickstart-lab"
+
+enable_resource_group = false
+enable_vnet           = false
+enable_environment    = false
+enable_container_app  = false
+enable_firewall       = false
+enable_app_gateway    = false
