@@ -1,0 +1,28 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets and local credentials
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+
+# Virtual machines and large images
+vm/
+*.vhdx
+*.vhd
+*.vmdk
+*.iso

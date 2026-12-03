@@ -85,4 +85,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-02-azure-appgw-rewrites](./2026-12-02-azure-appgw-rewrites) | Azure Application Gateway Rewrites: Headers, URLs and Safe Lab | |
 | [2026-12-02-azure-bastion-native-client](./2026-12-02-azure-bastion-native-client) | Azure Bastion Native Client: CLI, Tunnel and Safe Lab | |
 | [2026-12-02-azure-nw-next-hop](./2026-12-02-azure-nw-next-hop) | Azure Network Watcher Next Hop: Routes and Safe Lab | |
-
+| [2026-12-03-azure-route-filters](./2026-12-03-azure-route-filters) | Azure ExpressRoute Route Filters: Microsoft Peering and Safe Lab | |

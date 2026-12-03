@@ -1,0 +1,20 @@
+# Copy to terraform.tfvars only if you want to customize values.
+# Keep both enable_* flags false for zero-cost dry-run validation.
+
+enable_resource_group = false
+enable_route_filter   = false
+
+resource_group_name = "rg-er-routefilter-lab"
+location            = "eastus"
+route_filter_name   = "rf-mspeering-lab"
+rule_name           = "Allow-Selected-Communities"
+
+# Example regional Microsoft peering community (East US = 12076:51004).
+# Always verify current values via:
+#   az network route-filter rule list-service-communities
+# or https://learn.microsoft.com/en-us/azure/expressroute/expressroute-routing
+bgp_communities = [
+  "12076:51004"
+]
+
+existing_circuit_name = "er-circuit-existing-example"
