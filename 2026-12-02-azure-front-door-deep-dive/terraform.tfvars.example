@@ -1,0 +1,22 @@
+# Copy this file to terraform.tfvars only when you are ready to run a test plan.
+# Keep both safety switches false to verify a zero-resource, zero-cost plan first.
+
+enable_front_door_profile  = false
+enable_front_door_endpoint = false
+enable_waf_policy          = false
+
+# Valid official SKUs: "Standard_AzureFrontDoor" or "Premium_AzureFrontDoor"
+front_door_sku_name = "Standard_AzureFrontDoor"
+
+location            = "eastus"
+resource_group_name = "rg-afd-deepdive-lab"
+profile_name        = "afd-deepdive-lab-profile"
+endpoint_name       = "afd-deepdive-lab-ep"
+origin_group_name   = "og-web-global"
+
+# Replace with real HTTPS origin hostnames you own if you opt in to deploy
+origin_primary_host_name   = "origin-eastus.example.com"
+origin_secondary_host_name = "origin-westeurope.example.com"
+
+health_probe_path             = "/healthz"
+health_probe_interval_seconds = 30
