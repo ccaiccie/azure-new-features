@@ -1,0 +1,18 @@
+# Copy to terraform.tfvars only if you intentionally want to deploy billable Azure resources.
+# Keep all enable_* flags false for zero-cost local planning and validation.
+
+enable_vnet        = false
+enable_nat_gateway = false
+enable_udr         = false
+enable_aks_overlay = false
+
+location                   = "eastus2"
+name_prefix                = "aks-overlay-lab"
+vnet_cidr                  = "10.224.0.0/16"
+node_subnet_cidr           = "10.224.0.0/24"
+secondary_pool_subnet_cidr = "10.224.1.0/24"
+pod_cidr                   = "192.168.0.0/16"
+service_cidr               = "10.0.0.0/16"
+dns_service_ip             = "10.0.0.10"
+outbound_type              = "loadBalancer"
+max_pods_per_node          = 250

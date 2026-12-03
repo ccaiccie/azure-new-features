@@ -87,3 +87,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-02-azure-nw-next-hop](./2026-12-02-azure-nw-next-hop) | Azure Network Watcher Next Hop: Routes and Safe Lab | |
 | [2026-12-03-azure-route-filters](./2026-12-03-azure-route-filters) | Azure ExpressRoute Route Filters: Microsoft Peering and Safe Lab | |
 | [2026-12-03-azure-vnet-routing-appliance-shared-capacity](./2026-12-03-azure-vnet-routing-appliance-shared-capacity) | Azure VNet Routing Appliance Shared Capacity & Safe Lab | |
+| [2026-12-03-azure-aks-cni-overlay](./2026-12-03-azure-aks-cni-overlay) | Azure CNI Overlay for AKS: Pod IPs, Routing, and IP Planning | |
