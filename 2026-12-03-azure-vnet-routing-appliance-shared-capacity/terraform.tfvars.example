@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars only if you intentionally want to opt in.
+# By default, all enable_* flags are false so terraform apply creates ZERO
+# billable resources.
+#
+# WARNING:
+# - Shared capacity for Azure Virtual Network routing appliances is Public Preview.
+# - A 200-Gbps routing appliance and additional appliances can be costly.
+# - Confirm Microsoft.Network/AllowVirtualNetworkApplianceCapacityProvider
+#   feature registration, region eligibility, and subscription quota first.
+
+location            = "eastus"
+resource_group_name = "rg-vna-shared-capacity-lab"
+
+# Step 1: Set both to true for the minimum opted-in topology (1 provider + 1 consumer
+# = 2 appliances, which stays within the default 2-appliances-per-region quota).
+enable_base_network         = false
+enable_shared_capacity_pool = false
+
+# Step 2 (optional): Adds a 2nd consumer (3 appliances total in the same region).
+# Requires an approved Azure Virtual Network Routing Appliance Limit Increase Request Form.
+enable_extra_consumer = false
+
+# Step 3 (optional): Adds a sample UDR routing 10.0.0.0/8 to consumer-vna's private IP.
+enable_sample_udrs = false
