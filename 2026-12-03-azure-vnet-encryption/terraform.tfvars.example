@@ -1,0 +1,11 @@
+# Safe defaults: keep both flags false to create zero Azure resources.
+enable_lab         = false
+enable_peered_vnet = false
+
+# To opt in and deploy an encrypted virtual network in your own Azure subscription:
+# enable_lab             = true
+# enable_peered_vnet     = false
+# location               = "eastus2"
+# resource_group_name    = "rg-vnet-encryption-lab"
+# vnet_name              = "vnet-enc-primary"
+# encryption_enforcement = "AllowUnencrypted"
