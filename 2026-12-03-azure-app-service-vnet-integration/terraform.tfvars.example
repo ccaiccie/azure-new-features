@@ -1,0 +1,20 @@
+# Copy this file to terraform.tfvars only if you intentionally want to opt in.
+# All enable_* flags default to false so terraform apply creates zero billable resources.
+
+location            = "westus2"
+resource_group_name = "rg-appservice-vnet-lab"
+vnet_name           = "vnet-appservice-lab"
+
+# Choose a non-overlapping private range and a /26 integration subnet
+vnet_address_space        = ["10.220.0.0/16"]
+integration_subnet_prefix = "10.220.1.0/26"
+workload_subnet_prefix    = "10.220.2.0/24"
+
+app_service_plan_sku = "B1"
+app_name             = "app-vnet-integration-lab-change-me"
+route_all_traffic    = true
+
+# Opt-in flags (keep false for zero cost)
+enable_network     = false
+enable_app_service = false
+enable_nat_gateway = false
