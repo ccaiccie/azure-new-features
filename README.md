@@ -90,3 +90,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-03-azure-aks-cni-overlay](./2026-12-03-azure-aks-cni-overlay) | Azure CNI Overlay for AKS: Pod IPs, Routing, and IP Planning | |
 | [2026-12-03-azure-vnet-encryption](./2026-12-03-azure-vnet-encryption) | Azure Virtual Network Encryption: VM-to-VM Traffic and Safe Lab | |
 | [2026-12-03-azure-container-apps-networking](./2026-12-03-azure-container-apps-networking) | Azure Container Apps Networking: Custom VNet and Safe Lab | |
+| [2026-12-03-azure-appgw-private-deployment](./2026-12-03-azure-appgw-private-deployment) | Azure Application Gateway Private Deployment and Safe Lab | |

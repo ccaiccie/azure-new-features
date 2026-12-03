@@ -1,0 +1,21 @@
+# Safe-by-default values: terraform apply creates ZERO resources until you opt in.
+# Copy this file to terraform.tfvars and flip flags to true only when ready to incur Azure charges.
+
+enable_resource_group      = false
+enable_vnet                = false
+enable_nsg                 = false
+enable_route_table         = false
+enable_application_gateway = false
+enable_private_frontend    = false
+
+location                  = "eastus2"
+resource_group_name       = "rg-appgw-private-lab"
+vnet_name                 = "vnet-appgw-private-lab"
+appgw_subnet_prefix       = "10.10.4.0/24"
+backend_subnet_prefix     = "10.10.10.0/24"
+appgw_name                = "appgw-private-lab"
+appgw_sku_name            = "Standard_v2"
+appgw_sku_tier            = "Standard_v2"
+appgw_private_frontend_ip = "10.10.4.10"
+backend_private_ip        = "10.10.10.4"
+nva_next_hop_ip           = "10.20.1.4"
