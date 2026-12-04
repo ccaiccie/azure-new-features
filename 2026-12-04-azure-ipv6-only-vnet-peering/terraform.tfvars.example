@@ -1,0 +1,23 @@
+# Copy this file to terraform.tfvars and opt in only to the components you want to deploy.
+# All enable_* flags default to false so terraform apply creates zero billable resources by default.
+
+location            = "eastus2"
+resource_group_name = "rg-ipv6-peering-lab"
+
+enable_resource_group    = false
+enable_vnets             = false
+enable_ipv6_only_peering = false
+enable_test_vms          = false
+
+# Overlapping IPv4 space (shared intentionally by both VNets)
+overlapping_ipv4_cidr        = "10.1.0.0/16"
+overlapping_ipv4_subnet_cidr = "10.1.1.0/24"
+
+# Unique, non-overlapping IPv6 ULA spaces
+vnet1_ipv6_cidr        = "fd00:db8:1::/48"
+vnet1_ipv6_subnet_cidr = "fd00:db8:1:1::/64"
+vnet2_ipv6_cidr        = "fd00:db8:2::/48"
+vnet2_ipv6_subnet_cidr = "fd00:db8:2:1::/64"
+
+# Required only if you set enable_test_vms = true
+# admin_ssh_public_key = "ssh-ed25519 AAAA... your-key-here"
