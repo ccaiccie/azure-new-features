@@ -1,0 +1,24 @@
+# Safe-by-default example variables file.
+# Copy to terraform.tfvars only if you intentionally want to customize values.
+# Leave all enable_* flags set to false to avoid creating billable Azure resources.
+
+location            = "eastus"
+resource_group_name = "rg-dnat-rules-demo"
+firewall_sku_tier   = "Standard"
+
+# RFC 5737 documentation-range addresses (safe placeholders)
+dnat_source_addresses                = ["198.51.100.10/32"]
+dnat_destination_address_placeholder = "203.0.113.10"
+dnat_destination_port                = "443"
+dnat_translated_address              = "192.0.2.70"
+dnat_translated_port                 = "8443"
+dnat_protocols                       = ["TCP"]
+
+# Opt-in flags (ALL default to false; Azure Firewall and Public IPs bill per hour)
+enable_resource_group       = false
+enable_network              = false
+enable_public_ip            = false
+enable_firewall_policy      = false
+enable_firewall             = false
+enable_dnat_rule_collection = false
+enable_backend_route        = false
