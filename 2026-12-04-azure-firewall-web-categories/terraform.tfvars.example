@@ -1,0 +1,25 @@
+# Safe-by-default example values: all enable_* flags are false.
+# Running terraform apply with these values creates zero Azure resources.
+
+location                   = "eastus"
+resource_group_name        = "rg-azfw-webcat-lab"
+policy_name                = "afwp-webcat-premium-lab"
+rule_collection_group_name = "rcg-webcat-exceptions-lab"
+
+# RFC 5737 documentation range used for sample rules
+source_address_prefixes = ["192.0.2.0/24"]
+
+# Official exception pattern: allow www.linkedin.com at priority 100,
+# deny SocialNetworking at priority 200.
+allowed_exception_fqdns = ["www.linkedin.com"]
+denied_web_categories   = ["SocialNetworking"]
+
+# Opt-in flags (all default to false)
+enable_resource_group        = false
+enable_firewall_policy       = false
+enable_rule_collection_group = false
+enable_log_analytics         = false
+
+# WARNING: Azure Firewall Premium bills per deployment hour plus data processed.
+# Keep false unless you are actively testing and plan to destroy right away.
+enable_firewall_instance = false

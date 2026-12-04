@@ -1,0 +1,19 @@
+# Local Terraform state and cache files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local variable overrides and secrets
+*.tfvars
+!terraform.tfvars.example
+*.pem
+*.key
+*.pfx
+
+# Virtual machine artifacts
+vm/
+*.vhdx
+*.vhd

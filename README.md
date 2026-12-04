@@ -92,3 +92,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-03-azure-container-apps-networking](./2026-12-03-azure-container-apps-networking) | Azure Container Apps Networking: Custom VNet and Safe Lab | |
 | [2026-12-03-azure-appgw-private-deployment](./2026-12-03-azure-appgw-private-deployment) | Azure Application Gateway Private Deployment and Safe Lab | |
 | [2026-12-04-azure-ipv6-only-vnet-peering](./2026-12-04-azure-ipv6-only-vnet-peering) | Azure IPv6-Only VNet Peering (Preview): Overlap and Safe Lab | |
+| [2026-12-04-azure-firewall-web-categories](./2026-12-04-azure-firewall-web-categories) | Azure Firewall Web Categories: Standard vs Premium and Safe Lab | |
