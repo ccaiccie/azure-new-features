@@ -1,0 +1,22 @@
+# Terraform state and local plugin cache
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+!terraform.tfvars.example
+
+# Secrets, keys, and local artifacts
+*.pem
+*.key
+*.pfx
+.env
+vm/
+*.vhdx
+*.vhd

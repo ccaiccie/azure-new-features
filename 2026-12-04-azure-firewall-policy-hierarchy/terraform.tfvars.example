@@ -1,0 +1,30 @@
+# Copy to terraform.tfvars only when you are ready to opt in.
+# All enable_* flags default to false so terraform apply creates zero resources.
+
+location            = "eastus"
+resource_group_name = "rg-azfw-policy-hierarchy-lab"
+policy_sku          = "Standard"
+
+parent_policy_name = "afwp-base-security-eastus"
+child_policy_name  = "afwp-child-salesapp-eastus"
+
+# Official Threat Intelligence inheritance example:
+# Parent = Alert (Alert only), Child = Deny (Alert and deny — stricter override)
+parent_threat_intel_mode = "Alert"
+child_threat_intel_mode  = "Deny"
+
+# RFC 5737 documentation IP addresses
+parent_ti_allowlist_ips  = ["192.0.2.10"]
+child_ti_allowlist_ips   = ["198.51.100.20"]
+child_dnat_public_ip     = "203.0.113.10"
+child_dnat_translated_ip = "192.0.2.50"
+
+# Opt-in switches (keep false for a zero-resource dry run)
+enable_resource_group               = false
+enable_parent_policy                = false
+enable_child_policy                 = false
+enable_parent_rule_collection_group = false
+enable_child_rule_collection_group  = false
+
+# BILLABLE HOURLY RESOURCE — keep false unless you intentionally deploy and destroy promptly
+enable_firewall_instance = false
