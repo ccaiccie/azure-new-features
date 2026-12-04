@@ -94,3 +94,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-04-azure-ipv6-only-vnet-peering](./2026-12-04-azure-ipv6-only-vnet-peering) | Azure IPv6-Only VNet Peering (Preview): Overlap and Safe Lab | |
 | [2026-12-04-azure-firewall-web-categories](./2026-12-04-azure-firewall-web-categories) | Azure Firewall Web Categories: Standard vs Premium and Safe Lab | |
 | [2026-12-04-azure-firewall-policy-hierarchy](./2026-12-04-azure-firewall-policy-hierarchy) | Azure Firewall Policy Hierarchy: Parent, Child, and Safe Lab | |
+| [2026-12-04-azure-waf-exclusions-tuning](./2026-12-04-azure-waf-exclusions-tuning) | Azure WAF Exclusions and Tuning: Anomaly Scoring, False Positives and Safe Lab | |

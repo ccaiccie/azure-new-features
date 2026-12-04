@@ -1,0 +1,63 @@
+{
+  "note": "SYNTHETIC EXAMPLE ONLY - All IDs, IPs (RFC 5737), and hostnames are fake placeholders.",
+  "records": [
+    {
+      "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/RG-WAF-TUNING-LAB-001/PROVIDERS/MICROSOFT.NETWORK/APPLICATIONGATEWAYS/APPGW-WAF-TUNING-LAB-001",
+      "operationName": "ApplicationGatewayFirewall",
+      "time": "2026-12-04T18:15:22.1040000Z",
+      "category": "ApplicationGatewayFirewallLog",
+      "properties": {
+        "instanceId": "appgw_0",
+        "clientIp": "203.0.113.42",
+        "requestUri": "/api/catalog/search",
+        "ruleSetType": "Microsoft_DefaultRuleSet",
+        "ruleSetVersion": "2.1",
+        "ruleId": "942430",
+        "ruleGroup": "SQLI",
+        "message": "Restricted SQL Character Anomaly Detection (args): # of special characters exceeded (12)",
+        "action": "Matched",
+        "site": "Global",
+        "details": {
+          "message": "Warning. Pattern match against ARGS:search_filter exceeded special character threshold.",
+          "data": "Matched Data: a-b_c:d/e(f)+g=h found within ARGS:search_filter",
+          "file": "Microsoft_DefaultRuleSet_2.1.conf",
+          "line": "942430"
+        },
+        "hostname": "app.example.test",
+        "transactionId": "9f8e7d6c5b4a3210123456789abcdef0",
+        "policyId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-waf-tuning-lab-001/providers/Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/wafpol-tuning-lab-001",
+        "policyScope": "Global",
+        "policyScopeName": "Global"
+      }
+    },
+    {
+      "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/RG-WAF-TUNING-LAB-001/PROVIDERS/MICROSOFT.NETWORK/APPLICATIONGATEWAYS/APPGW-WAF-TUNING-LAB-001",
+      "operationName": "ApplicationGatewayFirewall",
+      "time": "2026-12-04T18:15:22.1045000Z",
+      "category": "ApplicationGatewayFirewallLog",
+      "properties": {
+        "instanceId": "appgw_0",
+        "clientIp": "203.0.113.42",
+        "requestUri": "/api/catalog/search",
+        "ruleSetType": "Microsoft_DefaultRuleSet",
+        "ruleSetVersion": "2.1",
+        "ruleId": "949110",
+        "ruleGroup": "EVALUATION",
+        "message": "Inbound Anomaly Score Exceeded (Total Score: 5)",
+        "action": "Detected",
+        "site": "Global",
+        "details": {
+          "message": "Mandatory anomaly evaluation triggered because total anomaly score reached threshold 5 (Detection mode logs only).",
+          "data": "Last Matched Data: ARGS:search_filter",
+          "file": "Microsoft_DefaultRuleSet_2.1.conf",
+          "line": "949110"
+        },
+        "hostname": "app.example.test",
+        "transactionId": "9f8e7d6c5b4a3210123456789abcdef0",
+        "policyId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-waf-tuning-lab-001/providers/Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies/wafpol-tuning-lab-001",
+        "policyScope": "Global",
+        "policyScopeName": "Global"
+      }
+    }
+  ]
+}

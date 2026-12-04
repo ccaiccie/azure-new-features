@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars only if you want to customize settings.
+# Every enable_* flag defaults to false so zero resources are created by default.
+
+location            = "eastus"
+resource_group_name = "rg-waf-tuning-lab-001"
+waf_policy_name     = "wafpol-tuning-lab-001"
+app_gateway_name    = "appgw-waf-tuning-lab-001"
+
+enable_resource_group = false
+enable_waf_policy     = false
+enable_exclusions     = false
+enable_rule_overrides = false
+enable_log_scrubbing  = false
+
+# WARNING: Setting enable_app_gateway = true creates a billable WAF_v2
+# Application Gateway (billed per gateway-hour and per capacity unit-hour).
+enable_app_gateway = false
+
+waf_mode                 = "Detection"
+managed_rule_set_type    = "Microsoft_DefaultRuleSet"
+managed_rule_set_version = "2.1"
+
+max_request_body_size_in_kb      = 128
+request_body_inspect_limit_in_kb = 128
+file_upload_limit_in_mb          = 100
