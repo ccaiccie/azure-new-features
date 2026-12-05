@@ -1,0 +1,15 @@
+# Sample Azure NSG rules (educational model, offline only)
+# Format: priority|direction|name|protocol|source|src_port|destination|dst_port|access
+# Addresses use RFC 5737 documentation ranges only.
+100|Inbound|AllowHttpsFromTrustedCidrs|TCP|198.51.100.0/24,203.0.113.0/24|*|192.0.2.0/26|443,8443|Allow
+110|Inbound|AllowAdminFromTrustedCidr|TCP|198.51.100.10/32|*|192.0.2.0/26|22|Allow
+200|Inbound|ShadowedDenyHttps|TCP|198.51.100.0/24|*|192.0.2.0/26|443|Deny
+65000|Inbound|AllowVNetInBound|Any|VirtualNetwork|0-65535|VirtualNetwork|0-65535|Allow
+65001|Inbound|AllowAzureLoadBalancerInBound|Any|AzureLoadBalancer|0-65535|0.0.0.0/0|0-65535|Allow
+65500|Inbound|DenyAllInbound|Any|0.0.0.0/0|0-65535|0.0.0.0/0|0-65535|Deny
+
+200|Outbound|AllowRegionalStorageOutbound|TCP|192.0.2.0/26|*|Storage.EastUS2|443|Allow
+4096|Outbound|DenyInternetOutboundOverride|Any|0.0.0.0/0|0-65535|Internet|0-65535|Deny
+65000|Outbound|AllowVnetOutBound|Any|VirtualNetwork|0-65535|VirtualNetwork|0-65535|Allow
+65001|Outbound|AllowInternetOutBound|Any|0.0.0.0/0|0-65535|Internet|0-65535|Allow
+65500|Outbound|DenyAllOutBound|Any|0.0.0.0/0|0-65535|0.0.0.0/0|0-65535|Deny
