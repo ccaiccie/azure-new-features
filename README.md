@@ -96,3 +96,4 @@ Each video has its own folder. Copy `terraform.tfvars.example` to `terraform.tfv
 | [2026-12-04-azure-firewall-policy-hierarchy](./2026-12-04-azure-firewall-policy-hierarchy) | Azure Firewall Policy Hierarchy: Parent, Child, and Safe Lab | |
 | [2026-12-04-azure-waf-exclusions-tuning](./2026-12-04-azure-waf-exclusions-tuning) | Azure WAF Exclusions and Tuning: Anomaly Scoring, False Positives and Safe Lab | |
 | [2026-12-04-azure-firewall-dnat-rules](./2026-12-04-azure-firewall-dnat-rules) | Azure Firewall DNAT Rules: Publish Private Services, Translated Addresses and Safe Lab | |
+| [2026-12-04-azure-firewall-ip-groups](./2026-12-04-azure-firewall-ip-groups) | Azure Firewall IP Groups: Reusable Address Sets, Limits and Safe Lab | |

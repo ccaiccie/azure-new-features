@@ -1,0 +1,27 @@
+# Copy to terraform.tfvars only if you explicitly want to customize values.
+# Leave every enable_* flag false for a zero-resource dry run.
+
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "eastus"
+
+enable_resource_group        = false
+enable_ip_groups             = false
+enable_firewall_policy       = false
+enable_rule_collection_group = false
+
+# RFC 5737 documentation ranges only (wildcards * and 0.0.0.0/0 are rejected by validation).
+branch_office_cidrs = [
+  "192.0.2.0/26",
+  "192.0.2.64/26",
+  "192.0.2.128-192.0.2.143",
+]
+
+shared_services_cidrs = [
+  "198.51.100.10",
+  "198.51.100.64/26",
+]
+
+partner_ingress_cidrs = [
+  "203.0.113.10/32",
+  "203.0.113.64/28",
+]
